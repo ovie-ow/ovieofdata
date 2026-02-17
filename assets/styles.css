@@ -1,0 +1,111 @@
+/* CSS imports */
+@import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+
+
+/* set page behaviour */
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding-bottom: 10rem;
+}
+
+/* set nav links behaviour  */
+.nav-link {
+  font-size: 1em;
+  color: aliceblue;
+}
+
+.nav-link:hover {
+  color: goldenrod;
+}
+
+/* set media icon */
+.fab {
+  color: black;
+  font-size: 30px;
+}
+
+/* set image width */
+.image {
+  width: 100%;
+  height: 100%;
+}
+
+/* set navigation opacity */
+.navbar-blur {
+  backdrop-filter: blur(10px);
+  z-index: 999;
+}
+
+/* set text paragrapgh*/
+.pp_1 {
+  text-align: justify;
+}
+
+/* set dropdown width */
+.dd,
+.in-put {
+  width: 12em;
+}
+
+/* set result output and sumit button */
+#submit-button {
+  max-width: 10em;
+  color: white;
+}
+
+/* set cvd outlook */
+.cvd-con {
+  min-height: 100dvh;
+  background-color: #bebebe;
+}
+
+.navbar-toggler {
+  border: 0.1px solid #bebebe;
+}
+
+.checker-label {
+  display: "flex";
+  flex-direction: "column";
+  align-items: "center";
+  justify-content: "center";
+}
+
+.text {
+  text-align: justify;
+}
+
+/* font styles */
+.macondo-regular {
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.titillium-web-regular {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.form-check-input:checked::before {
+    background-color: white !important;
+}
+
+/* Switch background when ON */
+.form-check-input:checked {
+    background-color: goldenrod !important;   /* purple */
+    border-color: goldenrod !important;
+}
+
+.form-check-input {
+    background-color: white !important;
+    border-color: white!important;
+}
+
+
+
