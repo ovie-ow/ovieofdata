@@ -14,7 +14,7 @@ font_awesome = "https://use.fontawesome.com/releases/v5.8.1/css/all.css"
 cdn = "https://cdn.materialdesignicons.com/5.4.55/css/materialdesignicons.min.css"
 
 
-logo = "/assets/images/portfolio_logo_trans.PNG"
+logo = "/assets/images/ovilytics.PNG"
 
 nav_routes = [
     ("Time Series", "/tsa/", "fas fa-chart-line me-2"),
@@ -62,7 +62,7 @@ def footer():
                         [
                             html.Span("Copyright "),
                             html.I(className="fa-regular fa-copyright"),
-                            html.Span(f" {get_current_year()} Kinglytics"),
+                            html.Span(f" {get_current_year()} Ovilytics"),
                         ],
                         className="text macondo-regular",
                     ),
